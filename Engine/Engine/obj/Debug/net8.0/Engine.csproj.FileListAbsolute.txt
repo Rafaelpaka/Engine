@@ -1,0 +1,5 @@
+C:\Users\06010477\source\repos\Engine\Engine\obj\Debug\net8.0\Engine.csproj.AssemblyReference.cache
+C:\Users\06010477\source\repos\Engine\Engine\obj\Debug\net8.0\Engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\06010477\source\repos\Engine\Engine\obj\Debug\net8.0\Engine.AssemblyInfoInputs.cache
+C:\Users\06010477\source\repos\Engine\Engine\obj\Debug\net8.0\Engine.AssemblyInfo.cs
+C:\Users\06010477\source\repos\Engine\Engine\obj\Debug\net8.0\Engine.csproj.CoreCompileInputs.cache
